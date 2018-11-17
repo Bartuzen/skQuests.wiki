@@ -1,0 +1,1 @@
+## Spigot Page: [Click Me](https://www.spigotmc.org/resources/skquest-easily-configurable-infinite-quests-for-your-server.61459/)
